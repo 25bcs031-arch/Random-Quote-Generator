@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover, save and share short quotes from classic writers and thinkers.">
+  <title>Quotable | Random quote generator</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand">Quotable</span>
+    <button type="button" class="btn" id="theme-toggle" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main class="layout">
+    <section aria-labelledby="page-title">
+      <h1 id="page-title">A line worth keeping</h1>
+      <div class="filters" id="filters" role="group" aria-label="Filter by topic"></div>
+
+      <figure class="quote-card" aria-live="polite">
+        <blockquote id="quote-text">Loading a quote…</blockquote>
+        <figcaption>
+          <span id="quote-author"></span>
+          <cite id="quote-source"></cite>
+        </figcaption>
+      </figure>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="new-quote">New quote</button>
+        <button type="button" class="btn" id="save-quote" aria-pressed="false">Save</button>
+        <button type="button" class="btn" id="copy-quote">Copy</button>
+        <button type="button" class="btn" id="share-quote">Share</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </section>
+
+    <aside class="saved" aria-labelledby="saved-title">
+      <h2 id="saved-title">Saved quotes</h2>
+      <p id="saved-empty">Nothing saved yet. Select Save to keep a quote here.</p>
+      <ul id="saved-list"></ul>
+    </aside>
+  </main>
+
+  <noscript><p class="status">Turn on JavaScript to see quotes.</p></noscript>
+  <script src="js/quotes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
